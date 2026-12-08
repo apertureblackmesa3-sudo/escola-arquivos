@@ -1,0 +1,124 @@
+================================================================================
+            GUIA DEFINITIVO DE REVISÃO: MODELAGEM DE DADOS E SQL
+================================================================================
+
+1. CONCEITOS FUNDAMENTAIS DE MODELAGEM
+--------------------------------------------------------------------------------
+* ENTIDADES:
+  - Forte: Existe por conta própria (ex: Cliente, Turma).
+  - Fraca: Depende de outra entidade para existir (ex: Dependente, ItemPedido).
+
+* ATRIBUTOS:
+  - Características de uma entidade (ex: Nome, CPF, DataNascimento).
+  - Opcional vs. Obrigatório (NULL vs. NOT NULL).
+
+* RELACIONAMENTOS E CARDINALIDADE:
+  - 1:1 (Um para Um): Ex: Pessoa <-> CPF.
+  - 1:N (Um para Muitos): Ex: Turma <-> Aluno. A FK fica do lado N (Muitos).
+  - N:N (Muitos para Muitos): Ex: Aluno <-> Disciplina. Requer tabela intermediária.
+
+* TABELAS:
+  - Estrutura de dados organizada em colunas (atributos) e linhas (registros).
+
+
+2. FORMAS NORMAIS (NORMALIZAÇÃO)
+--------------------------------------------------------------------------------
+"Cada atributo deve depender da chave (1FN), da chave inteira (2FN) e de nada além da chave (3FN)."
+
+* 1FN (Primeira Forma Normal):
+  - Garante atomicidade dos valores (apenas 1 valor por célula).
+  - Elimina grupos repetitivos / listas.
+  - Exige a definição de uma Chave Primária (PK).
+
+* 2FN (Segunda Forma Normal):
+  - Deve estar na 1FN.
+  - Elimina dependências parciais: nenhum atributo pode depender de apenas UMA PARTE
+    de uma chave primária composta (concatenada).
+
+* 3FN (Terceira Forma Normal):
+  - Deve estar na 2FN.
+  - Elimina dependências transitivas: nenhum atributo não-chave pode depender de
+    outro atributo não-chave.
+
+
+3. TIPOS DE DADOS NO SQL SERVER
+--------------------------------------------------------------------------------
+* TEXTO:
+  - CHAR(n): Tamanho FIXO. Ideal para dados com tamanho constante (ex: UF CHAR(2), CPF CHAR(11)).
+  - VARCHAR(n): Tamanho VARIÁVEL. Economiza espaço quando o tamanho oscila (ex: Nome VARCHAR(100)).
+  - NCHAR(n) / NVARCHAR(n): Suporte a Unicode (caracteres especiais, idiomas).
+  - VARCHAR(MAX): Textos extremamente longos (até 2 GB).
+
+* NÚMEROS E DATAS:
+  - INT: Números inteiros.
+  - NUMERIC(p, s) / DECIMAL(p, s): Números exatos com casas decimais (p = total de dígitos, s = decimais).
+  - DATE: Apenas data (AAAA-MM-DD).
+  - DATETIME: Data e hora.
+
+
+4. RESTRIÇÕES E PROPRIEDADES (CONSTRAINTS)
+--------------------------------------------------------------------------------
+* PK (Primary Key): Chave Primária. Identifica de forma única cada linha.
+* FK (Foreign Key): Chave Estrangeira. Garante a integridade referencial vinculando com a PK de outra tabela.
+* NOT NULL (NN): Torna o campo OBRIGATÓRIO.
+* NULL: Torna o campo OPCIONAL.
+* CHECK: Regra de validação (ex: CHECK (Idade >= 18)).
+* DEFAULT: Valor padrão caso nada seja informado.
+* IDENTITY(1,1): Auto-incremento automático para chaves primárias (1, 2, 3...).
+* UNIQUE: Garante que os valores da coluna não se repitam (ex: CPF, Email).
+
+
+5. ESTRUTURA E CRIAÇÃO DE BANCO (DDL)
+--------------------------------------------------------------------------------
+-- Criar Banco de Dados
+CREATE DATABASE Escola;
+USE Escola;
+
+-- Criar Tabela Forte
+CREATE TABLE Turma (
+    ID_Turma INT IDENTITY(1,1) PRIMARY KEY,
+    Nome_Turma VARCHAR(50) NOT NULL
+);
+
+-- Criar Tabela com Chave Estrangeira e Validações
+CREATE TABLE Aluno (
+    ID_Aluno INT IDENTITY(1,1) PRIMARY KEY,
+    Nome VARCHAR(100) NOT NULL,
+    CPF CHAR(11) NOT NULL UNIQUE,
+    Idade INT CHECK (Idade >= 0),
+    ID_Turma INT NOT NULL,
+    
+    FOREIGN KEY (ID_Turma) REFERENCES Turma(ID_Turma)
+);
+
+
+6. MANIPULAÇÃO DE DADOS: O C.R.U.D. (DML)
+--------------------------------------------------------------------------------
+[C] REATE  -> INSERT INTO  (Inserir novos registros)
+[R] EAD    -> SELECT       (Consultar / Ler registros)
+[U] PDATE  -> UPDATE       (Atualizar registros existentes)
+[D] ELETE  -> DELETE       (Apagar registros)
+
+* INSERT (Inserção):
+  INSERT INTO Turma (Nome_Turma) VALUES ('Turma A');
+  INSERT INTO Aluno (Nome, CPF, Idade, ID_Turma) 
+  VALUES ('Ana Silva', '12345678901', 20, 1);
+
+* SELECT (Consulta):
+  SELECT * FROM Aluno;
+  SELECT Nome, Idade FROM Aluno WHERE Idade >= 18;
+
+* UPDATE (Atualização):
+  -- ATENÇÃO: NUNCA ESQUEÇA O WHERE!
+  UPDATE Aluno
+  SET Nome = 'Ana Souza', Idade = 21
+  WHERE ID_Aluno = 1;
+
+* DELETE (Remoção):
+  -- ATENÇÃO: NUNCA ESQUEÇA O WHERE!
+  DELETE FROM Aluno
+  WHERE ID_Aluno = 1;
+
+================================================================================
+                         BOA SORTE NA SUA PROVA! 🚀
+================================================================================

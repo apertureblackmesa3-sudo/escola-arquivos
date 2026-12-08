@@ -1,0 +1,14 @@
+#include <stdio.h>
+int main(){
+	int n1, n2, n3, n4, resp;
+	 printf("Digite os número1:");
+	  scanf("%d",&n1);
+	   printf("Digite os número2:");
+	  scanf("%d",&n2);
+	   printf("Digite os número3:");
+	  scanf("%d",&n3);
+	   printf("Digite os número4:");
+	  scanf("%d",&n4);
+	  resp = (n1+n2+n3+n4)/4;
+	  printf("a media dos 4 numero e=%d",resp);
+}

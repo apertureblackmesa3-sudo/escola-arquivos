@@ -1,0 +1,10 @@
+.bot:hover:hover
+{
+     transition: border 0.4s ease;
+      transform: translateY(-6px);
+      border: 3px solid rgb(55, 9, 77);
+       box-shadow: 7px 7px 3px 2px black;
+           background-color: rgb(55, 9, 77);
+    transform: translateY(-3px);
+
+}

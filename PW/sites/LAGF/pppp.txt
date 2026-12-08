@@ -1,0 +1,128 @@
+nome: latino americano game fest 26
+sigla: LAGF
+base; CCXP
+conceitos: jogos, cosplazy e animes
+
+o que ter: login, area de jogos
+Guia de Textos para as Páginas da LAGF
+1. Inicial (Home)
+Barra de navegação: Início | Eventos | Tecnologia | Cosplay | Sobre | Contato | Entrar
+
+Texto:
+
+LAGF: O Ponto de Encontro Definitivo dos Games e da Cultura Geek!
+
+Bem-vindo ao hub oficial da LAGF! Prepare-se para viver uma experiência imersiva unindo os consoles mais potentes da atualidade, nostalgia retrô, campeonatos eletrizantes e o melhor do universo dos animes e da cultura pop.
+
+Explore nosso site para conferir a programação completa dos nossos 4 grandes stands principais, cadastrar seu cosplay, ver os patrocinadores e garantir sua participação nesse evento épico!
+
+2. Login / Cadastro
+Barra de navegação: Nenhuma (Fundo padrão: Azul/Roxo #3b1bac)
+
+Texto:
+
+Faça parte da LAGF!
+
+Crie sua conta ou faça login para gerenciar sua participação no evento, salvar seus ingressos, registrar seu cosplay e ficar por dentro de todas as novidades em primeira mão.
+
+[ Campo de E-mail ]
+
+[ Campo de Senha ]
+
+[ Botão: Entrar ] | [ Botão: Cadastrar-se ]
+
+3. Eventos / Futuro
+Barra de navegação: Início | Eventos | Tecnologia | Cosplay | Sobre | Contato | Entrar
+
+Texto:
+
+Próximas Edições e Futuro da LAGF
+
+O universo geek não para de crescer, e nós também não! Confira aqui uma prévia dos futuros eventos, expansões e edições especiais que estamos preparando para os próximos anos. Fique ligado para não perder nenhuma novidade da nossa agenda!
+
+4. Cosplays
+Barra de navegação: Início | Eventos | Tecnologia | Cosplay | Sobre | Contato | Entrar
+
+Texto:
+
+Área do Cosplayer: Confirme sua Presença!
+
+Você vai vir caracterizado? A LAGF tem um espaço especial para celebrar a arte do cosplay, com desfiles, concurso e camarim exclusivo.
+
+Confirme que você é um cosplayer preenchendo o cadastro rápido abaixo para garantir benefícios exclusivos e prioridade nas inscrições do palco otaku!
+
+[ Botão: Confirmar que sou Cosplayer ]
+
+5. Eventos (Detalhes dos Stands)
+Barra de navegação: Início | Eventos | Tecnologia | Cosplay | Sobre | Contato | Entrar
+
+Texto:
+
+Nossos 4 Grandes Stands e Atrações
+
+Conheça em detalhes as principais experiências que vão agitar a LAGF:
+
+1. Arena Free-to-Play de Consoles: Estações com os consoles mais potentes da atualidade, campeonatos relâmpago e a Retrozone.
+
+2. Palco Otaku & Universo Geek: Concursos de cosplay, quiz interativo de animes, mangás e painéis especiais.
+
+3. Beco dos Artistas e Lojas: Artistas independentes, action figures, vestuário temático e itens colecionáveis exclusivos.
+
+4. Arena VR & Realidade Imersiva: Tecnologia de ponta para você entrar literalmente dentro dos seus jogos favoritos.
+
+6. Contatos
+Barra de navegação: Início | Eventos | Tecnologia | Cosplay | Sobre | Contato | Entrar
+
+Texto:
+
+Fale Conosco e Patrocinadores
+
+Tem alguma dúvida, sugestão ou quer levar sua marca para a LAGF? Entre em contato com a nossa equipe!
+
+E-mail: contato@lagf.com.br
+
+Redes Sociais: @LAGFOficial
+
+Marcas que apoiam o evento: Confira abaixo nossos principais parceiros e patrocinadores que tornam essa experiência possível.
+
+7. Sobre
+Barra de navegação: Início | Eventos | Tecnologia | Cosplay | Sobre | Contato | Entrar
+
+Texto:
+
+Sobre a LAGF e Quem Faz Acontecer
+
+A LAGF nasceu da paixão em comum por jogos, tecnologia e cultura pop. Nosso objetivo é criar um ecossistema seguro, divertido e vibrante para a comunidade geek.
+
+Desenvolvedores: Conheça a equipe por trás da criação do evento e da plataforma digital.
+
+Patrocinadores: Empresas e marcas parceiras que acreditam na força do mercado gamer e geek.
+
+8. Tecnologia Geral
+Barra de navegação: Início | Eventos | Tecnologia | Cosplay | Sobre | Contato | Entrar
+
+Texto:
+
+Consoles e Tecnologia na LAGF
+
+Quer saber quais hardwares você vai encontrar para testar no evento? Confira a lista completa de consoles e tecnologias presentes em nossas arenas:
+
+Nova Geração: PlayStation 5, Xbox Series X/S, Nintendo Switch OLED.
+
+Realidade Virtual: Óculos VR de última geração com experiências imersivas.
+
+Retrozone: Consoles clássicos das décadas de 80, 90 e 2000 em funcionamento para os saudosistas.
+
+9. Patrocinadores
+Barra de navegação: Início | Eventos | Tecnologia | Cosplay | Sobre | Contato | Entrar
+
+Texto:
+
+Nossos Patrocinadores
+
+O sucesso da LAGF só é possível graças ao apoio de marcas incríveis que fomentam o mercado de games, tecnologia e cultura geek. Conheça nossos patrocinadores oficiais e confira as ativações exclusivas que eles prepararam para você no evento!
+
+Rodapé (Presente em todas as páginas):
+
+© 2026 LAGF - Todos os direitos reservados. | Desenvolvido com foco em games, consoles e cultura geek. | [Termos de Uso] | [Política de Privacidade]
+ 

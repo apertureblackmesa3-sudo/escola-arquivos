@@ -1,0 +1,12 @@
+#include <stdio.h>
+int main(){
+	int n1,n2,n3, resp;
+	 printf("qual o preço do março?");
+	  scanf("%d",&n1);
+	   printf("quantos marços são consumdo por dia?");
+	  scanf("%d",&n2);
+	   printf("a quanto anos a pessoa fuma?");
+	  scanf("%d",&n3);
+	  resp = n1*n2*n3*365;
+	  printf("voce gastou ja %dr$",resp);
+}

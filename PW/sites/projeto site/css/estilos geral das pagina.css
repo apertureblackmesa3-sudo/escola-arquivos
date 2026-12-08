@@ -1,0 +1,22 @@
+o *{margin: 0; padding: 0; box-sizing: border-box;}
+
+img {
+  border-radius: 15px;
+   width: 300px;
+  height: 200px;
+  object-fit: cover;
+  margin: 20px; /* Cria um espaço de 20px em todos os lados da imagem */
+}
+.a {
+    display: flex; /* Coloca os itens lado a lado */
+    align-items: center; /* Alinha o texto verticalmente ao meio da imagem */
+    gap: 20px; /* Cria um espaçamento entre a imagem e o texto */
+     margin: 20px; /* Cria um espaço de 20px em todos os lados da imagem */
+    
+}
+
+.a img {
+    width: 350px; /* Define um tamanho para a imagem */
+    border-radius: 10px; /* Opcional: deixa as bordas arredondadas */
+    box-shadow: 0 4px 10px rgba(177, 65, 65, 0.1);
+}

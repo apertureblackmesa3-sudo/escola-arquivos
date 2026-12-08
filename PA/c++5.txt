@@ -1,0 +1,10 @@
+#include <stdio.h>
+int main(){
+	int n1,n2, resp;
+	 printf("Digite quantos litros o carro gastou:");
+	  scanf("%d",&n1);
+	   printf("Digite quantos km foram rodados pelo carro:");
+	  scanf("%d",&n2);
+	  resp = (n2/n1);
+	  printf("o carro percorreu km/la=%d",resp);
+}

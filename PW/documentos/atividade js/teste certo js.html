@@ -1,0 +1,17 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Teste Correto Body</title>
+</head>
+<body>
+<h1 id="titulo">Texto Original</h1>
+<!-- Script posicionado no final garante que o h1 já existe -->
+<script src="correto.js"></script>
+</body>
+</html>
+// correto.js
+const titulo = document.getElementById("titulo");
+titulo.innerText = "Texto Alterado com Sucesso!";
+console.log("Elemento manipulado com segurança.");

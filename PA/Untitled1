@@ -1,0 +1,23 @@
+#include <stdio.h>
+
+#define TAMANHO 5
+
+int main() {
+    int vetor[TAMANHO];
+    int i;
+
+    // Leitura dos elementos do vetor
+    printf("Digite %d numeros inteiros:\n", TAMANHO);
+    for (i = 0; i < TAMANHO; i++) {
+        printf("Posicao [%d]: ", i);
+        scanf("%d", &vetor[i]);
+    }
+
+    // Exibição do vetor da última para a primeira posição
+    printf("\nConteudo do vetor em ordem inversa:\n");
+    for (i = TAMANHO - 1; i >= 0; i--) {
+        printf("Posicao [%d]: %d\n", i, vetor[i]);
+    }
+
+    return 0;
+}

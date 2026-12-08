@@ -1,0 +1,8 @@
+#include <stdio.h>
+int main(){
+	int n, resp;
+	 printf("Digite um número:");
+	  scanf("%d",&n);
+	  resp = (n+n);
+	  printf("o dobro e =%d",resp);
+}

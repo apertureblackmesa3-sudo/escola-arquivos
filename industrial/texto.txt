@@ -1,0 +1,1877 @@
+usar para restaurar o texto:
+
+const audio = document.getElementById("musica");
+const entrada = document.getElementById("entrada");
+const btnEntrar = document.getElementById("btnEntrar");
+const btnSom = document.getElementById("btnSom");
+
+audio.volume = 0.3; // de 0 a 1
+
+btnEntrar.addEventListener("click", () => {
+  audio.play();
+  entrada.style.display = "none";
+  btnSom.hidden = false;
+});
+
+btnSom.addEventListener("click", () => {
+  if (audio.paused) {
+    audio.play();
+    btnSom.textContent = "🔊";
+  } else {
+    audio.pause();
+    btnSom.textContent = "🔇";
+  }
+});:root {
+  --vermelho: #ee1c25;
+  --vermelho-claro: #ff5058;
+  --texto: #eaeaea;
+  --fundo: #252525;
+  --card: #2e2e2e;
+  --destaque: #fff3a3;
+  --borda: #444;
+}
+
+* { box-sizing: border-box; }
+
+#entrada {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  background: var(--fundo);
+  text-align: center;
+  padding: 20px;
+}
+
+#entrada h2 {
+  color: var(--vermelho-claro);
+  margin: 0;
+}
+
+#entrada button {
+  padding: 14px 30px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #fff;
+  background: var(--vermelho);
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#entrada button:hover {
+  background: var(--vermelho-claro);
+}
+
+.txtoent
+{
+  -webkit-text-fill-color: #fff;
+}
+
+#btnSom {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 100;
+  width: 50px;
+  height: 50px;
+  font-size: 1.4rem;
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: var(--texto);
+  background: var(--fundo);
+}
+
+header {
+  background: var(--vermelho);
+  padding: 14px 24px;
+}
+
+header a {
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+
+.intro {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.intro h1 { color: var(--vermelho-claro); }
+.intro p { text-align: justify; }
+.intro img { max-width: 100%; height: auto; margin-top: 16px; }
+
+.layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 32px;
+  max-width: 1100px;
+  margin: 0 auto 48px;
+  padding: 0 20px;
+  align-items: start;
+}
+
+aside {
+  position: sticky;
+  top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.img-slot {
+  background: var(--card);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  padding: 8px;
+  height: 40%;
+}
+
+.img-slot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  height: 40%;
+}
+
+main {
+  background: var(--card);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  padding: 24px 28px;
+}
+
+main h2 {
+  margin-top: 40px;
+  padding-bottom: 6px;
+  border-bottom: 3px solid var(--vermelho);
+  color: var(--vermelho-claro);
+}
+
+main h2:first-child { margin-top: 0; }
+
+main h3 { margin-bottom: 4px; }
+
+main ul { padding-left: 22px; }
+main li { margin-bottom: 6px; }
+
+mark {
+  background: var(--destaque);
+  color: #000;
+  padding: 0 3px;
+  border-radius: 3px;
+}
+
+@media (max-width: 800px) {
+  .layout { grid-template-columns: 1fr; }
+
+  aside {
+    position: static;
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .img-slot { min-width: 200px; }
+}
+.cbc1
+{
+    align-items: center;
+    text-align: center;
+    font-size: 35px;
+}
+
+.grif
+{
+  -webkit-text-fill-color: #ff000f;
+}<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>entrar site</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/icon-removebg-preview.png">
+</head>
+<body>
+    <div id="entrada">
+        <h2>Linha 3 - Vermelha</h2>
+        <button id="btnEntrar">Entrar no site 🚇</button>
+    </div>
+
+    <button id="btnSom" hidden aria-label="Ativar ou silenciar o som">🔊</button>
+    <audio id="musica" src="audios/[1144] Metrô SP - Avisos Sonoros da Linha 1 - Azul_[cut_20sec].mp3" loop></audio>
+
+    <script src="javascript/metro.js"></script>
+</body>
+</html><!-- Nomes:Matheus Magalhães Soares Gonçalves 1AI;
+      Yuri da Costa 1AI;
+      Renato Soares dos Santos;
+      Italo Rodrigues de Aquino. -->
+
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linha 3 - Vermelha</title>
+<link rel="stylesheet" href="style.css">
+ <link rel="icon" type="image/png" href="images/icon-removebg-preview.png">
+ <link rel="javascript" href="javascript/metro.js">
+
+</head>
+<body>
+  
+  <button id="btnSom" hidden aria-label="Ativar ou silenciar o som">🔊</button>
+<audio id="musica" src="audio/musica.mp3" loop></audio>
+
+<script src="script.js"></script>
+
+<header class="cbc1"><a target="_blank" class="cbc1" href="https://www.metro.sp.gov.br/pt_BR/sua-viagem/linhas-estacoes/linha-3-vermelha/">Linha três - Vermelha</a></header>
+
+<section class="intro">
+  <h1>Mapa da linha-3-vermelha</h1>
+  <p>       A linha três vermelha do Metrô de São Paulo, <span class="grif">anteriormente chamada de linha Leste-Oeste, foi a segunda linha de metrô a ser inaugurada</span> em São Paulo, <span class="grif">inicialmente conectando a estação da Sé a Brás</span>, 
+    posteriormente ocorreram suas demais expansões, tornando-se atualmente a linha três vermelha,
+     <span class="grif">contendo 18 estações</span>,
+     ligando de Palmeiras-Barra Funda a Corinthians-Itaquera. Ademais, a linha três vermelha é a linha com a maior 
+     demanda de passageiros do sistema metroviário, transportando diariamente mais de um milhão de passageiros em suas 
+     <span class="grif">18 estações e ao longo de seus 22 quilômetros de extensão.</span></p>
+  <img src="images/Linha-vermelha-metro-SP-texto-branco.png" alt="Mapa da Linha 3-Vermelha do Metrô de São Paulo">
+</section>
+
+<div class="layout">
+
+<aside>
+  <div class="img-slot">
+    <img src="images/6259177940_2dbc6427c1_z.jpg" alt="Trem da Frota K do Metrô de São Paulo">
+  </div>
+  <div class="img-slot">
+    <img src="images/Frota-G-Metrô-de-São-Paulo1.jpg" alt="Trem da Frota G do Metrô de São Paulo">
+  </div>
+  <div class="img-slot">
+    <img src="images/frotah-patio-itaquera-metrosp-renatolobo.jpg" alt="Trem da Frota H do Metrô de São Paulo">
+  </div>
+</aside>
+
+<main>
+<h2>Frota K</h2>
+
+<h3>Origem</h3>
+<p>A Frota K do Metrô de São Paulo é uma série de <mark>TUES reformados da Frota C</mark>, originalmente construídos pela Cobrasma, de identificação atual <mark>K01 a K25</mark>, sendo complementados pela Frota L, cuja numeração começa no L26 e termina no L47.</p>
+<p>A Frota K nunca havia operado fora da Linha 3-Vermelha, até <mark>junho de 2025</mark>, quando a composição K11 fez sua viagem inaugural na Linha 1-Azul.</p>
+<p>A Frota C foi fabricada <mark>entre 1979 e 1986</mark> pelo consórcio composto por Francorail, Société MTE, JS, BBC, TCO e Cobrasma, na fábrica desta última, localizada em Sumaré (hoje Hortolândia).</p>
+
+<h3>Modernização</h3>
+<p>Entre <mark>2011 e 2014</mark>, a frota foi reformada pelo consórcio MTTrens (Grupo MPE, Temoinsa e TTrans), em Três Rios, formando a atual Frota K. Os trens passaram a operar em <mark>corrente alternada e controle microprocessado</mark>, contra os antigos em corrente contínua e sistema Chopper.</p>
+<p>Além de facilitar a manutenção, isso gerou tanta economia de energia que, mesmo com a adição de <mark>ar-condicionado</mark> no salão de passageiros e na cabine, os trens continuaram a consumir quantidade similar de eletricidade em relação aos antigos, com ventilação convencional.</p>
+<p>Também foi atualizada a comunicação visual (máscaras e pintura) e adicionados equipamentos para informar melhor os passageiros: placas com LEDs perto das portas indicando estações percorridas e próxima estação, painéis de mensagem variável e <mark>lâmpada sobre as portas alertando usuários surdos ou com deficiência auditiva</mark> do fechamento iminente. Foram instalados novos sistemas de segurança e supervisão e atualizada a sinalização.</p>
+
+<h3>Problemas e defesa</h3>
+<p>No início da operação, vários relatos de problemas foram propagados, embora tenham sido rebatidos pela Companhia do Metropolitano. Falhas são comuns em trens recém-entregues, o que era o caso da série quando apresentava mais problemas.</p>
+<p>Além disso, foi a frota que teve a modernização concluída de forma mais rápida, sendo <mark>a única a cumprir o prazo</mark> estabelecido.</p>
+<p>Durante a modernização, os truques não foram atualizados; depois, o Metrô substituiu as antigas peças de todas as composições. Mesmo assim, a frota é <mark>a segunda com maior número de falhas</mark>: seu MKBF (quilometragem média entre falhas) só é superior ao da Frota E, construída em 1999.</p>
+
+<h3>A polêmica do K07</h3>
+<p>A Frota K ficou muito conhecida por uma grande polêmica no início de sua operação, e um trem em especial era o terror de todos: o <mark>K07</mark>. Tudo começou quando o carro K075 <mark>descarrilou perto da estação Palmeiras-Barra Funda, em 5 de agosto de 2013</mark>. O Metrô reteve todas as demais unidades da frota K que operavam na época, deixando um desfalque de 7 trens na Linha 3.</p>
+<p>Aquele ano terminou com a informação de que, em um único mês, a frota teria apresentado cerca de <mark>696 falhas</mark>, sendo <mark>300 só no K07</mark>.</p>
+
+<h3>Denúncias e investigação</h3>
+<p>O Sindicato dos Metroviários alegou que operadores evitavam assumir o comando dos trens da frota por receio de algo pior. Também afirmou que a modernização saiu <mark>mais cara do que comprar trens novos</mark> e que a tela de monitoramento da cabine (DDU) apresentava informações duvidosas ou sem procedência. Segundo funcionários, as composições envolvidas em ocorrências graves seriam: K01, K03, K05, K07, K10, K11, K14, K15, K19, K22 e K24.</p>
+<p>O Ministério Público foi acionado. A líder do consórcio é a T'Trans, uma das empresas acusadas de <mark>formação de cartel</mark> em editais de fornecimento de trens e ampliação da malha metroferroviária paulista. Segundo denúncias da Siemens, também envolvida em fraudes, membros da administração do PSDB nos governos Mário Covas, Geraldo Alckmin e José Serra teriam participado do conluio. Os promotores estimam que o esquema tenha retirado <mark>900 milhões de reais</mark> dos cofres públicos.</p>
+
+<h3>Último incidente</h3>
+<p>Em <mark>31 de agosto de 2022</mark>, o próprio K07 colidiu com o final de uma das vias do pátio Belém durante testes do novo sistema de sinalização CBTC. Desta vez, a culpa foi de um técnico da Alstom que fazia testes estáticos e gerou um comando errado no computador de bordo, fazendo o trem se mover indevidamente.</p>
+<p>Após o acidente, o Metrô imobilizou o K01 e trocou um carro entre os dois para recolocar o K07 em operação (renumerando o K011 para K071). O K071 original e os outros 5 carros do K01 (K012 ao K016) ficaram retidos no pátio Itaquera, aguardando para voltar a operar.</p>
+
+<h2>Frota G</h2>
+
+<h3>Compra</h3>
+<p>A compra veio de um aditivo a um contrato de <mark>67 trens assinado em 1992</mark>, dividido em 2 lotes:</p>
+<ul>
+<li><mark>1º lote:</mark> 45 trens para a expansão da Linha 2-Verde, entre Vila Madalena e Vila Prudente.</li>
+<li><mark>2º lote:</mark> 22 trens, sendo 16 para complementar a frota da Linha 3-Vermelha e outros 6 para a expansão até Guaianases (antigo projeto da Linha 6-Laranja).</li>
+</ul>
+<p>Em <mark>2007</mark>, a Companhia do Metropolitano fez um aditivo de 15% do 2º lote. Até ali, outros 11 trens (Frota E) já haviam sido entregues. Isso gerou controvérsias.</p>
+<p>As composições foram montadas na fábrica da Alstom, na Lapa, entre 2007 e 2008. A primeira, de prefixo 213, estreou em <mark>28 de março de 2009</mark> na estação Alto do Ipiranga, em evento com música, confetes e o então governador José Serra conduzindo o primeiro trem novo.</p>
+
+<h3>Condenação pelo TCE</h3>
+<p>Em <mark>novembro de 2017</mark>, o Tribunal de Contas do Estado (TCE) julgou <mark>irregular</mark> a compra. O motivo: usar um contrato de 1992 para comprar trens em 2007, já que a Lei de Licitações permite reaproveitar um contrato por no máximo 5 anos. A decisão atingiu também a Frota E, pois o contrato venceu em 1997 e a frota só foi entregue em 1999.</p>
+<p>Os 16 trens foram comprados por <mark>R$ 500 milhões</mark> (valores de 2007), que atualizados chegam a <mark>R$ 930 milhões</mark>. O Metrô alegou que, com os trens da Alstom, foi possível inaugurar três estações: Sacomã, Tamanduateí e Vila Prudente, que de outro modo ficariam mais tempo inoperantes.</p>
+<p>A conselheira Cristiana de Castro Moraes, revisora do processo, discordou: segundo ela, o cenário econômico e de mercado de 2007 era completamente distinto do de 1992, sendo imprópria a utilização do saldo contratual atualizado na aquisição de trens já obsoletos. Ela afirmou ainda que <mark>não houve pesquisa de preços com consulta direta a fornecedores</mark>, apenas pesquisa em sites.</p>
+
+<h3>Características</h3>
+<p>A Frota G <mark>iniciou um novo padrão</mark> na companhia: a modernização das frotas A, C e D (Linhas 1 e 3) se baseou nas novas composições.</p>
+<ul>
+<li>No início, houve controvérsia pelos tetos rebaixados nas extremidades dos carros, onde ficam os equipamentos de ar-condicionado.</li>
+<li>Primeira frota <mark>"híbrida"</mark>: chegou com ATC e CBTC instalados de fábrica.</li>
+<li>Primeira com <mark>portas elétricas</mark> e com <mark>câmeras de monitoramento</mark> nos salões.</li>
+<li>Plaquinhas de metal abaixo da identificação do carro trazem homenagens a ONGs, comunidades e ao Metrô SP.</li>
+<li>As janelas basculantes foram baseadas nas da frota P (CAF).</li>
+<li>O ar-condicionado é da ThermoKing.</li>
+</ul>
+
+<h2>Frota H</h2>
+
+<h3>Compra e chegada</h3>
+<p>Para renovar a frota das Linhas 1 e 3, o Metrô precisou adquirir <mark>17 composições de 6 carros</mark>. Em agosto de 2007 foi aberta concorrência internacional, com propostas da Alstom e da CAF. A vencedora foi a espanhola <mark>CAF</mark>, por <mark>R$ 410.024.445,00</mark>.</p>
+<p>As duas primeiras unidades (H59 e H60) foram fabricadas em Beasain, na Espanha. Como a CAF também ganhou a licitação de 40 trens para a CPTM, o estado exigiu que ela abrisse uma <mark>fábrica no Brasil</mark>, em Hortolândia.</p>
+<p>Os dois primeiros trens embarcaram em Bilbao e chegaram ao porto de Santos em dezembro de 2009. Em <mark>28 de março de 2010</mark>, o H59 foi entregue na Linha 3, na estação Tatuapé, junto com a primeira unidade da série 7000 da CPTM (Q004). Depois veio o H60, também para a Linha 3, e em setembro o H52 foi para a Linha 1.</p>
+<p>A previsão era que H52 a H58 ficassem na Linha 1 e H59 a H68 na Linha 3. No <mark>fim de 2013</mark>, o Metrô realocou todos os H para a Linha 3, porque suas portas mais largas ajudam no fluxo de embarque e desembarque. Em troca, a Linha 1 recebeu trens da frota D.</p>
+
+<h3>Curiosidades</h3>
+<ul>
+<li>Nos protótipos espanhóis H59 e H60, as marcas de solda nas extremidades dos carros são <mark>verticais</mark> (pensados para passagem entre carros); nos fabricados no Brasil, são <mark>horizontais</mark>.</li>
+<li>O H60 chegou de fábrica numerado como "H52", embora já existisse um H52 na fábrica da CAF em Hortolândia.</li>
+<li>Após o acidente em Carrão, o <mark>H56</mark> ficou parado 2 anos, voltando em 2014. Foi encostado de novo entre 2017 e 2019, retornando em 17/03/2019.</li>
+<li>H59, H60, H61, H64, H65 e H68 chegaram a rodar na Linha 1-Azul por necessidade operacional.</li>
+<li>Diferente das outras frotas, no H o <mark>manípulo de operação manual gira para a esquerda</mark>.</li>
+<li>Em 2013, a Linha 1 recebeu 12 trens da frota D (D29, D30, D34, D35, D37, D40, D41, D42, D45, D46 e D47) em troca dos H que foram para a Linha 3.</li>
+<li>O H59 foi usado na <mark>canibalização</mark> (retirada de peças para outras composições). Ficou parado 5 anos (2014-2018) e voltou a circular na Linha 3 em 03/10/2018.</li>
+<li>O H53 foi encostado em 2018 e voltou a operar 3 anos depois, em 26/06/2021.</li>
+</ul>
+
+<h3>Contexto político</h3>
+<p>A compra ocorreu em meio ao processo do TCE que declarou irregular a compra das Frotas E e G, fornecidas pela Alstom. Assim, a Alstom perdeu a licitação e desde então <mark>nunca mais venceu grandes concorrências</mark> no Metrô de SP e na CPTM, limitando-se a duas pequenas encomendas para a CPTM.</p>
+<p>A exigência de fabricação local pelo governo estadual, atendendo ao lobby da Associação Brasileira da Indústria Ferroviária (ABIFER), <mark>limitou a concorrência</mark> na compra de trens em São Paulo. Na mesma época, o governo do Rio de Janeiro adquiriu trens fabricados na China por valores menores.</p>
+</main>
+<button id="btnSom" hidden aria-label="Ativar ou silenciar o som">🔊</button>
+<audio id="musica" src="audio/musica.mp3" loop></audio>
+
+</div>
+</body>
+</html> Faça co que ao pressionar o botao da linha 3 redireciona ao home e toque o audio
+
+O ChatGPT disse:
+Sim. O problema principal é que você tem IDs btnSom e musica duplicados e dois HTMLs misturados. Faça assim:
+
+1. Na página da Linha 3, use o botão
+<button id="btnEntrar">Linha 3 - Vermelha 🚇</button>
+
+<audio id="musica" loop>
+    <source src="audios/[1144] Metrô SP - Avisos Sonoros da Linha 1 - Azul_[cut_20sec].mp3" type="audio/mpeg">
+</audio>
+
+2. No metro.js
+const btnEntrar = document.getElementById("btnEntrar");
+const audio = document.getElementById("musica");
+
+btnEntrar.addEventListener("click", () => {
+    // Toca o áudio após o clique do usuário
+    audio.volume = 0.3;
+    audio.play();
+
+    // Redireciona para o home
+    window.location.href = "index.html";
+});
+
+Importante
+Se você quer que o áudio continue tocando depois do redirecionamento para index.html, o audio.play() da página atual não continuará após a troca de página.
+
+Nesse caso, coloque o áudio e o código de reprodução também no index.html:
+
+<audio id="musica" autoplay loop>
+    <source src="audios/[1144] Metrô SP - Avisos Sonoros da Linha 1 - Azul_[cut_20sec].mp3" type="audio/mpeg">
+</audio>
+
+E, no index.html, faça o botão de entrada iniciar o áudio:
+
+const audio = document.getElementById("musica");
+const btnEntrar = document.getElementById("btnEntrar");
+
+btnEntrar.addEventListener("click", () => {
+    audio.volume = 0.3;
+    audio.play();
+});
+
+Não use dois elementos com o mesmo id (btnSom ou musica) na mesma página, pois isso pode fazer o JavaScript pegar o elemento errado.
+
+
+Você disse:
+
+faça que ao entrar na pagina home ele toque o audio
+
+O ChatGPT disse:
+Sim. Para o áudio tocar assim que o usuário entrar na Home, o navegador normalmente bloqueia autoplay com som. Como o usuário já clicou no botão “Entrar no site”, podemos aproveitar esse clique para liberar o áudio e passar a informação para a Home.
+
+Na página da Linha 3
+Troque o JavaScript por:
+
+const btnEntrar = document.getElementById("btnEntrar");
+
+btnEntrar.addEventListener("click", () => {
+    sessionStorage.setItem("tocarAudio", "true");
+    window.location.href = "index.html";
+});
+
+No index.html
+Coloque o áudio:
+
+<audio id="musica" loop>
+    <source src="audios/[1144] Metrô SP - Avisos Sonoros da Linha 1 - Azul_[cut_20sec].mp3" type="audio/mpeg">
+</audio>
+
+E no JavaScript da Home:
+
+const audio = document.getElementById("musica");
+
+audio.volume = 0.3;
+
+if (sessionStorage.getItem("tocarAudio") === "true") {
+    audio.play()
+        .then(() => {
+            sessionStorage.removeItem("tocarAudio");
+        })
+        .catch((erro) => {
+            console.log("O navegador bloqueou o áudio:", erro);
+        });
+}
+
+Porém, há uma forma melhor no seu caso
+Como o usuário já clicou em “Entrar no site”, podemos iniciar o áudio antes do redirecionamento e guardar a preferência. Mas, ao carregar uma nova página, o navegador pode exigir novamente uma interação.
+
+Se você quer que funcione de forma 100% confiável, recomendo manter a tela #entrada na Home e fazer o áudio começar quando o usuário clicar em “Entrar no site 🚇”. Assim o clique autoriza o áudio e não há bloqueio de autoplay.
+
+Seu fluxo ficaria:
+
+Linha 3 → clicar no botão → Home → clicar "Entrar no site 🚇" → áudio começa.
+
+Se você quiser, também posso organizar os 3 arquivos completos (index.html, style.css e metro.js) do seu projeto, corrigindo os IDs duplicados e deixando o botão 🔊 funcionando.
+
+
+
+
+HostGator Brasil LTDA
+Crie seu Site com IA
+Mesmo sem saber nada de programação, design ou copy.
+Anúncio
+
+Você disse:
+
+faça o codigo do js e do entrar.html do zer
+
+O ChatGPT disse:
+Claro. Vou deixar o entrar.html como uma página inicial simples: o usuário clica em “Entrar no site 🚇”, o áudio começa e depois ele é levado para index.html.
+
+entrar.html
+entrar.html
+
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Linha 3 - Vermelha</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/icon-removebg-preview.png">
+</head>
+
+<body>
+
+    <div id="entrada">
+        <h2>Linha 3 - Vermelha</h2>
+
+        <p>Bem-vindo ao site da Linha 3 - Vermelha 🚇</p>
+
+        <button id="btnEntrar">
+            Entrar no site 🚇
+        </button>
+    </div>
+
+    <audio id="musica" loop>
+        <source src="audios/[1144] Metrô SP - Avisos Sonoros da Linha 1 - Azul_[cut_20sec].mp3" type="audio/mpeg">
+        Seu navegador não suporta áudio.
+    </audio>
+
+    <script src="javascript/metro.js"></script>
+
+</body>
+</html>
+
+javascript/metro.js
+metro.js
+
+
+
+const btnEntrar = document.getElementById("btnEntrar");
+const audio = document.getElementById("musica");
+
+btnEntrar.addEventListener("click", () => {
+
+    // Volume do áudio
+    audio.volume = 0.3;
+
+    // Inicia o áudio
+    audio.play();
+
+    // Guarda a informação de que o usuário entrou pelo botão
+    sessionStorage.setItem("audioAtivo", "true");
+
+    // Vai para a página Home
+    window.location.href = "index.html";
+});
+
+E no index.html
+Para o áudio continuar funcionando na Home, coloque este áudio no index.html:
+
+<audio id="musica" loop>
+    <source src="audios/[1144] Metrô SP - Avisos Sonoros da Linha 1 - Azul_[cut_20sec].mp3" type="audio/mpeg">
+</audio>
+
+E no JavaScript da Home, use:
+
+const audio = document.getElementById("musica");
+
+audio.volume = 0.3;
+
+if (sessionStorage.getItem("audioAtivo") === "true") {
+    audio.play()
+        .then(() => {
+            sessionStorage.removeItem("audioAtivo");
+        })
+        .catch(() => {
+            console.log("O navegador bloqueou o áudio.");
+        });
+}
+
+Atenção: o audio.play() executado em entrar.html não consegue continuar tocando depois que a página é destruída pelo window.location.href. Por isso o código da Home tenta iniciar o áudio novamente. Em alguns navegadores isso pode ser bloqueado por política de autoplay. A maneira mais garantida é fazer o clique de entrada acontecer na própria Home.
+
+
+
+
+Jsk Cloud e Infraestrutura LTDA
+A melhor hospedagem no Brasil
+VPS, bare metal, colocation e hospedagem no Brasil.
+Anúncio
+
+Você disse:
+image.png
+O ChatGPT disse:
+Pela imagem, o erro é:
+
+ERR_FILE_NOT_FOUND
+
+E o endereço que o Chrome está tentando abrir é:
+
+D:/industrial/pages/index.html
+
+Ou seja, o problema não é o JavaScript nem o áudio. O Chrome não está encontrando o index.html nesse local.
+
+Confira sua estrutura de pastas
+Pelo seu código, recomendo deixar assim:
+
+industrial/
+│
+├── pages/
+│   ├── entrar.html
+│   └── index.html
+│
+├── javascript/
+│   └── metro.js
+│
+├── audios/
+│   └── [1144] Metrô SP - Avisos Sonoros da Linha 1 - Azul_[cut_20sec].mp3
+│
+├── images/
+│   ├── icon-removebg-preview.png
+│   ├── Linha-vermelha-metro-SP-texto-branco.png
+│   └── ...
+│
+└── style.css
+
+Mas existe um detalhe importante: se entrar.html está dentro de pages/, o caminho para o JavaScript e áudio muda.
+
+pages/entrar.html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Entrar - Linha 3 Vermelha</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="icon" type="image/png" href="../images/icon-removebg-preview.png">
+</head>
+
+<body>
+
+    <div id="entrada">
+        <h2>Linha 3 - Vermelha</h2>
+
+        <button id="btnEntrar">
+            Entrar no site 🚇
+        </button>
+    </div>
+
+    <audio id="musica" loop>
+        <source src="../audios/[1144] Metrô SP - Avisos Sonoros da Linha 1 - Azul_[cut_20sec].mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="../javascript/metro.js"></script>
+
+</body>
+</html>
+
+javascript/metro.js
+const btnEntrar = document.getElementById("btnEntrar");
+
+btnEntrar.addEventListener("click", () => {
+
+    // Informa para a Home que o áudio deve tocar
+    sessionStorage.setItem("tocarAudio", "true");
+
+    // Vai para a Home
+    window.location.href = "index.html";
+
+});
+
+E atenção ao index.html
+Como ele também está dentro de pages/, o link correto é:
+
+<script src="../javascript/metro.js"></script>
+
+e não:
+
+<script src="javascript/metro.js"></script>
+
+Para testar agora
+No VS Code, abra a pasta industrial inteira, e não apenas a pasta pages.
+
+Depois abra:
+
+industrial/pages/entrar.html
+
+O botão deve levar para:
+
+industrial/pages/index.html
+
+Se o seu index.html não está dentro de pages, me mostre a estrutura das pastas do VS Code (a barra lateral esquerda) que eu te passo os caminhos exatos.
+
+
+Você disse:
+image.png
+O ChatGPT disse:
+Agora ficou claro o problema. 👍
+
+Na sua pasta pages, o arquivo da Home se chama:
+
+home.html
+
+e não index.html.
+
+Por isso seu código:
+
+window.location.href = "index.html";
+
+está causando o ERR_FILE_NOT_FOUND.
+
+Além disso, seu metro.js está tentando procurar btnEntrar e musica em qualquer página. Vamos organizar corretamente.
+
+1. entrar.html
+Substitua tudo pelo seguinte:
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Entrar - Linha 3 Vermelha</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/icon-removebg-preview.png">
+</head>
+
+<body>
+
+    <div id="entrada">
+
+        <h2>Linha 3 - Vermelha</h2>
+
+        <button id="btnEntrar">
+            Entrar no site 🚇
+        </button>
+
+    </div>
+
+    <script src="javascript/metro.js"></script>
+
+</body>
+
+</html>
+
+2. metro.js
+Apague o código que está aí e coloque exatamente este:
+
+const btnEntrar = document.getElementById("btnEntrar");
+
+if (btnEntrar) {
+
+    btnEntrar.addEventListener("click", () => {
+
+        // Informa para a Home que o usuário entrou pelo botão
+        sessionStorage.setItem("tocarAudio", "true");
+
+        // Vai para a Home
+        window.location.href = "home.html";
+
+    });
+
+}
+
+O detalhe importante
+Agora está:
+
+window.location.href = "home.html";
+
+porque na sua pasta realmente existe:
+
+home.html
+
+3. No home.html
+No seu home.html, coloque o áudio.
+
+Por exemplo, logo depois de <body>:
+
+<audio id="musica" loop>
+    <source src="audios/[1144] Metrô SP - Avisos Sonoros da Linha 1 - Azul_[cut_20sec].mp3" type="audio/mpeg">
+</audio>
+
+E coloque este código antes de </body>:
+
+<script src="javascript/metro.js"></script>
+
+4. Agora altere o metro.js para funcionar também na Home
+Use esta versão completa:
+
+const btnEntrar = document.getElementById("btnEntrar");
+const audio = document.getElementById("musica");
+
+
+// ===============================
+// BOTÃO ENTRAR
+// ===============================
+
+if (btnEntrar) {
+
+    btnEntrar.addEventListener("click", () => {
+
+        // Guarda que o usuário clicou para entrar
+        sessionStorage.setItem("tocarAudio", "true");
+
+        // Vai para a Home
+        window.location.href = "home.html";
+
+    });
+
+}
+
+
+// ===============================
+// ÁUDIO DA HOME
+// ===============================
+
+if (audio) {
+
+    audio.volume = 0.3;
+
+    const tocarAudio = sessionStorage.getItem("tocarAudio");
+
+    if (tocarAudio === "true") {
+
+        audio.play()
+            .then(() => {
+
+                // Remove a informação depois de iniciar
+                sessionStorage.removeItem("tocarAudio");
+
+            })
+            .catch((erro) => {
+
+                console.log("Não foi possível iniciar o áudio:", erro);
+
+            });
+
+    }
+
+}
+
+Sua estrutura está correta assim
+Pela imagem que você mandou:
+
+PAGES
+│
+├── audios
+│   └── [1144] Metrô SP - Avisos Sonoros...
+│
+├── images
+│
+├── javascript
+│   └── metro.js
+│
+├── entrar.html
+├── home.html
+└── style.css
+
+Então os caminhos estão corretos:
+
+<link rel="stylesheet" href="style.css">
+
+<script src="javascript/metro.js"></script>
+
+<audio id="musica">
+    <source src="audios/SEU_AUDIO.mp3">
+</audio>
+
+E o redirecionamento:
+
+window.location.href = "home.html";
+
+⚠️ Uma observação importante sobre o áudio
+O Chrome pode bloquear o áudio automático na home.html, mesmo que o usuário tenha clicado no botão da página anterior. Isso é uma regra de autoplay do navegador.
+
+Se isso acontecer, a solução mais garantida é fazer o botão "Entrar no site 🚇" ficar na própria home.html, pois aí o audio.play() acontece diretamente dentro do clique do usuário.
+
+Mas primeiro teste esse código. O erro da sua imagem especificamente será resolvido trocando index.html por home.html.
+
+
+Você disse:
+
+faz redirecionar
+
+O ChatGPT disse:
+Sim. Como o seu arquivo se chama home.html, basta fazer o botão redirecionar para ele.
+
+Use este metro.js:
+
+const btnEntrar = document.getElementById("btnEntrar");
+
+if (btnEntrar) {
+    btnEntrar.addEventListener("click", function () {
+        window.location.href = "home.html";
+    });
+}
+
+E no entrar.html, confira se o botão está assim:
+
+<button id="btnEntrar">
+    Entrar no site 🚇
+</button>
+
+E o JavaScript está sendo carregado assim:
+
+<script src="javascript/metro.js"></script>
+
+Sua estrutura
+PAGES
+├── entrar.html
+├── home.html
+├── style.css
+├── javascript
+│   └── metro.js
+├── audios
+└── images
+
+Então:
+
+entrar.html → clicar no botão → home.html ✅
+
+Se o entrar.html e o home.html estão na mesma pasta, não use ../home.html. É simplesmente:
+
+window.location.href = "home.html";
+
+
+Você disse:
+
+const btnEntrar = document.getElementById("btnEntrar");
+
+if (btnEntrar) {
+
+    btnEntrar.addEventListener("click", () => {
+
+        // Informa para a Home que o usuário entrou pelo botão
+        sessionStorage.setItem("tocarAudio", "true");
+
+        // Vai para a Home
+        window.location.href = "home.html";
+
+    });
+
+}
+const btnEntrar = document.getElementById("btnEntrar");
+const audio = document.getElementById("musica");
+
+
+// ===============================
+// BOTÃO ENTRAR
+// ===============================
+
+if (btnEntrar) {
+
+    btnEntrar.addEventListener("click", () => {
+
+        // Guarda que o usuário clicou para entrar
+        sessionStorage.setItem("tocarAudio", "true");
+
+        // Vai para a Home
+        window.location.href = "home.html";
+
+    });
+
+}
+
+
+// ===============================
+// ÁUDIO DA HOME
+// ===============================
+
+if (audio) {
+
+    audio.volume = 0.3;
+
+    const tocarAudio = sessionStorage.getItem("tocarAudio");
+
+    if (tocarAudio === "true") {
+
+        audio.play()
+            .then(() => {
+
+                // Remove a informação depois de iniciar
+                sessionStorage.removeItem("tocarAudio");
+
+            })
+            .catch((erro) => {
+
+                console.log("Não foi possível iniciar o áudio:", erro);
+
+            });
+
+    }
+
+}const btnEntrar = document.getElementById("btnEntrar");
+
+if (btnEntrar) {
+    btnEntrar.addEventListener("click", function () {
+        window.location.href = "home.html";
+    });
+}
+
+O ChatGPT disse:
+Você colocou o mesmo código 3 vezes no metro.js. Isso vai dar erro porque você declarou const btnEntrar várias vezes.
+
+Apague tudo do seu metro.js e coloque somente este código:
+
+const btnEntrar = document.getElementById("btnEntrar");
+const audio = document.getElementById("musica");
+
+
+// BOTÃO ENTRAR
+if (btnEntrar) {
+
+    btnEntrar.addEventListener("click", () => {
+
+        // Guarda que o usuário clicou em entrar
+        sessionStorage.setItem("tocarAudio", "true");
+
+        // Redireciona para a Home
+        window.location.href = "home.html";
+
+    });
+
+}
+
+
+// ÁUDIO DA HOME
+if (audio) {
+
+    audio.volume = 0.3;
+
+    if (sessionStorage.getItem("tocarAudio") === "true") {
+
+        audio.play()
+            .then(() => {
+                sessionStorage.removeItem("tocarAudio");
+            })
+            .catch((erro) => {
+                console.log("Erro ao tocar o áudio:", erro);
+            });
+
+    }
+
+}
+
+No entrar.html
+O botão precisa ser:
+
+<button id="btnEntrar">
+    Entrar no site 🚇
+</button>
+
+E no final do entrar.html:
+
+<script src="javascript/metro.js"></script>
+
+No home.html
+Coloque o áudio:
+
+<audio id="musica" loop>
+    <source src="audios/[1144] Metrô SP - Avisos Sonoros da Linha 1 - Azul_[cut_20sec].mp3" type="audio/mpeg">
+</audio>
+
+E também:
+
+<script src="javascript/metro.js"></script>
+
+Resultado
+entrar.html
+     ↓
+Clica "Entrar no site 🚇"
+     ↓
+home.html
+     ↓
+Tenta iniciar o áudio 🔊
+
+Importante: não coloque três códigos diferentes no metro.js. Deixe somente o código que passei acima.
+
+
+Você disse:
+
+nao esta tocando o audio
+
+O ChatGPT disse:
+Entendi. O problema é que você está tentando iniciar o áudio em home.html depois de trocar de página. O Chrome pode bloquear isso, mesmo que o usuário tenha clicado antes.
+
+A solução mais simples e confiável para o seu projeto é: o áudio começa no clique do botão e a Home é aberta na mesma ação.
+
+Mas existe um detalhe: se você realmente quer que o áudio continue tocando ao mudar de entrar.html para home.html, o elemento <audio> precisa estar na Home e o navegador pode bloquear o autoplay.
+
+Faça assim
+No seu entrar.html, deixe:
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Entrar - Linha 3 Vermelha</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="entrada">
+        <h2>Linha 3 - Vermelha</h2>
+
+        <button id="btnEntrar">
+            Entrar no site 🚇
+        </button>
+    </div>
+
+    <script src="javascript/metro.js"></script>
+
+</body>
+
+</html>
+
+E o metro.js:
+const btnEntrar = document.getElementById("btnEntrar");
+
+if (btnEntrar) {
+
+    btnEntrar.addEventListener("click", () => {
+
+        // Salva que o usuário clicou no botão
+        sessionStorage.setItem("tocarAudio", "true");
+
+        // Vai para a Home
+        window.location.href = "home.html";
+
+    });
+
+}
+
+Agora, no home.html
+Coloque dentro do <body>:
+
+<audio id="musica" loop>
+    <source src="audios/[1144] Metrô SP - Avisos Sonoros da Linha 1 - Azul_[cut_20sec].mp3" type="audio/mpeg">
+</audio>
+
+<button id="btnSom">🔊</button>
+
+E, no final do home.html, antes de </body>:
+
+<script src="javascript/metro.js"></script>
+
+E substitua o metro.js por este:
+const btnEntrar = document.getElementById("btnEntrar");
+const audio = document.getElementById("musica");
+const btnSom = document.getElementById("btnSom");
+
+
+// ============================
+// ENTRAR NA HOME
+// ============================
+
+if (btnEntrar) {
+
+    btnEntrar.addEventListener("click", () => {
+
+        sessionStorage.setItem("tocarAudio", "true");
+
+        window.location.href = "home.html";
+
+    });
+
+}
+
+
+// ============================
+// ÁUDIO NA HOME
+// ============================
+
+if (audio) {
+
+    audio.volume = 0.3;
+
+    const deveTocar = sessionStorage.getItem("tocarAudio");
+
+    if (deveTocar === "true") {
+
+        audio.play()
+            .then(() => {
+
+                console.log("Áudio iniciado!");
+
+                sessionStorage.removeItem("tocarAudio");
+
+            })
+            .catch((erro) => {
+
+                console.error("Erro ao iniciar áudio:", erro);
+
+            });
+
+    }
+
+}
+
+
+// ============================
+// BOTÃO DE SOM
+// ============================
+
+if (btnSom && audio) {
+
+    btnSom.addEventListener("click", () => {
+
+        if (audio.paused) {
+
+            audio.play();
+            btnSom.textContent = "🔊";
+
+        } else {
+
+            audio.pause();
+            btnSom.textContent = "🔇";
+
+        }
+
+    });
+
+}
+
+⚠️ Mas tem um ponto importante
+Se você estiver abrindo o site assim:
+
+file:///D:/industrial/pages/entrar.html
+
+o Chrome pode impedir o autoplay depois da navegação.
+
+Para testar se o áudio está funcionando, abra diretamente o home.html e clique no botão 🔊.
+
+Se o 🔊 funcionar, seu arquivo de áudio está correto e o problema é somente o bloqueio de autoplay após o redirecionamento.
+
+Se você quiser, eu posso te passar uma versão em que o botão "Entrar no site 🚇" já toca o áudio e a música continua tocando enquanto você navega pela Home, sem depender desse autoplay bloqueado.
+
+
+Você disse:
+
+faça o js colocar um blur e um botao assim que a pessoa entrar na home.html, e ao clicar no botao de audio tirar o blur e o audio tcar somente uma vez
+
+O ChatGPT disse:
+Sim. Vamos fazer de um jeito mais simples: ao abrir home.html, a página fica com blur e aparece um botão. Ao clicar, o blur desaparece e o áudio toca uma única vez.
+
+1. No home.html
+Coloque logo depois de <body>:
+
+<div id="telaAudio">
+    <button id="btnAudio">🔊 Entrar com áudio</button>
+</div>
+
+Depois coloque o áudio:
+
+<audio id="musica">
+    <source src="audios/[1144] Metrô SP - Avisos Sonoros da Linha 1 - Azul_[cut_20sec].mp3" type="audio/mpeg">
+</audio>
+
+E no final do home.html:
+
+<script src="javascript/metro.js"></script>
+
+2. No style.css
+Adicione:
+
+/* Tela que aparece ao entrar na Home */
+#telaAudio {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+/* Botão para liberar o áudio */
+#btnAudio {
+    padding: 18px 35px;
+
+    font-size: 1.2rem;
+    font-weight: bold;
+
+    color: white;
+    background: #ee1c25;
+
+    border: none;
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+
+    transition: 0.2s;
+}
+
+#btnAudio:hover {
+    background: #ff5058;
+    transform: scale(1.05);
+}
+
+3. metro.js
+Apague o código anterior e deixe somente este:
+
+const btnAudio = document.getElementById("btnAudio");
+const telaAudio = document.getElementById("telaAudio");
+const audio = document.getElementById("musica");
+
+if (btnAudio && telaAudio && audio) {
+
+    // Volume do áudio
+    audio.volume = 0.3;
+
+    btnAudio.addEventListener("click", () => {
+
+        // Remove o blur e a tela
+        telaAudio.style.display = "none";
+
+        // Toca o áudio somente uma vez
+        audio.currentTime = 0;
+
+        audio.play()
+            .then(() => {
+                console.log("Áudio iniciado.");
+            })
+            .catch((erro) => {
+                console.log("Erro ao tocar o áudio:", erro);
+            });
+
+    });
+
+}
+
+Resultado
+Quando entrar em:
+
+home.html
+
+vai aparecer:
+
+🔊 Entrar com áudio
+
+com a página atrás desfocada.
+
+Ao clicar:
+
+🔊 Entrar com áudio
+        ↓
+    remove blur
+        ↓
+   áudio começa
+        ↓
+  toca uma única vez
+
+Como o <audio> não tem loop, ele vai tocar somente uma vez e parar no final.
+
+Importante: remova qualquer outro btnEntrar, btnSom ou código de áudio antigo do metro.js, para não haver conflito.
+
+
+Entre para receber ajuda mais personalizada com escrita, reescrita e tradução.
+
+
+Entrar
+
+Cadastre-se grátis
+Você disse:
+
+faça o codigo inteiro
+
+O ChatGPT disse:
+Claro. Vou deixar os 3 arquivos completos, já organizados para o que você pediu:
+
+entrar.html → botão para entrar na Home.
+
+home.html → ao abrir, fica com blur + tela de áudio.
+
+Ao clicar em 🔊 Entrar com áudio, o blur desaparece.
+
+O áudio começa uma única vez e não fica em loop.
+
+metro.js controla tudo.
+
+Sem códigos duplicados.
+
+Estou considerando esta estrutura:
+
+pages/
+├── entrar.html
+├── home.html
+├── style.css
+├── javascript/
+│   └── metro.js
+├── audios/
+│   └── [1144] Metrô SP - Avisos Sonoros da Linha 1 - Azul_[cut_20sec].mp3
+└── images/
+    └── ...
+
+1. entrar.html
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Entrar - Linha 3 Vermelha</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/icon-removebg-preview.png">
+</head>
+
+<body>
+
+    <div id="entrada">
+
+        <h2>Linha 3 - Vermelha</h2>
+
+        <p>Bem-vindo ao site da Linha 3 - Vermelha 🚇</p>
+
+        <button id="btnEntrar">
+            Entrar no site 🚇
+        </button>
+
+    </div>
+
+    <script src="javascript/metro.js"></script>
+
+</body>
+
+</html>
+
+2. home.html
+Aqui está a sua Home com o sistema de áudio.
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Linha 3 - Vermelha</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="icon"
+          type="image/png"
+          href="images/icon-removebg-preview.png">
+
+</head>
+
+<body>
+
+    <!-- ================================= -->
+    <!-- TELA DE ÁUDIO / BLUR              -->
+    <!-- ================================= -->
+
+    <div id="telaAudio">
+
+        <div class="caixaAudio">
+
+            <h2>🚇 Linha 3 - Vermelha</h2>
+
+            <p>
+                Clique no botão para entrar no site com áudio.
+            </p>
+
+            <button id="btnAudio">
+                🔊 Entrar com áudio
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================================= -->
+    <!-- ÁUDIO                             -->
+    <!-- ================================= -->
+
+    <audio id="musica">
+        <source
+            src="audios/[1144] Metrô SP - Avisos Sonoros da Linha 1 - Azul_[cut_20sec].mp3"
+            type="audio/mpeg">
+    </audio>
+
+
+    <!-- ================================= -->
+    <!-- CONTEÚDO DO SITE                  -->
+    <!-- ================================= -->
+
+    <header class="cbc1">
+
+        <a
+            target="_blank"
+            href="https://www.metro.sp.gov.br/pt_BR/sua-viagem/linhas-estacoes/linha-3-vermelha/">
+
+            Linha três - Vermelha
+
+        </a>
+
+    </header>
+
+
+    <section class="intro">
+
+        <h1>Mapa da linha-3-vermelha</h1>
+
+        <p>
+            A linha três vermelha do Metrô de São Paulo,
+            <span class="grif">
+                anteriormente chamada de linha Leste-Oeste,
+                foi a segunda linha de metrô a ser inaugurada
+            </span>
+            em São Paulo.
+
+            <span class="grif">
+                inicialmente conectando a estação da Sé a Brás
+            </span>,
+
+            posteriormente ocorreram suas demais expansões,
+            tornando-se atualmente a linha três vermelha,
+
+            <span class="grif">
+                contendo 18 estações
+            </span>,
+
+            ligando de Palmeiras-Barra Funda a Corinthians-Itaquera.
+        </p>
+
+        <img
+            src="images/Linha-vermelha-metro-SP-texto-branco.png"
+            alt="Mapa da Linha 3-Vermelha do Metrô de São Paulo">
+
+    </section>
+
+
+    <div class="layout">
+
+        <aside>
+
+            <div class="img-slot">
+
+                <img
+                    src="images/6259177940_2dbc6427c1_z.jpg"
+                    alt="Trem da Frota K">
+
+            </div>
+
+            <div class="img-slot">
+
+                <img
+                    src="images/Frota-G-Metrô-de-São-Paulo1.jpg"
+                    alt="Trem da Frota G">
+
+            </div>
+
+            <div class="img-slot">
+
+                <img
+                    src="images/frotah-patio-itaquera-metrosp-renatolobo.jpg"
+                    alt="Trem da Frota H">
+
+            </div>
+
+        </aside>
+
+
+        <main>
+
+            <h2>Frota K</h2>
+
+            <h3>Origem</h3>
+
+            <p>
+                A Frota K do Metrô de São Paulo é uma série de
+                <mark>TUES reformados da Frota C</mark>,
+                originalmente construídos pela Cobrasma.
+            </p>
+
+            <p>
+                A Frota K nunca havia operado fora da Linha 3-Vermelha,
+                até junho de 2025.
+            </p>
+
+
+            <h3>Modernização</h3>
+
+            <p>
+                Entre <mark>2011 e 2014</mark>,
+                a frota foi reformada pelo consórcio MTTrens.
+            </p>
+
+            <p>
+                Os trens passaram a operar em
+                <mark>corrente alternada e controle microprocessado</mark>.
+            </p>
+
+
+            <h2>Frota G</h2>
+
+            <h3>Compra</h3>
+
+            <p>
+                A compra veio de um aditivo a um contrato de
+                <mark>67 trens assinado em 1992</mark>.
+            </p>
+
+
+            <h2>Frota H</h2>
+
+            <h3>Compra e chegada</h3>
+
+            <p>
+                Para renovar a frota das Linhas 1 e 3,
+                o Metrô adquiriu novas composições.
+            </p>
+
+            <p>
+                A vencedora foi a espanhola
+                <mark>CAF</mark>.
+            </p>
+
+        </main>
+
+    </div>
+
+
+    <!-- ================================= -->
+    <!-- JAVASCRIPT                        -->
+    <!-- ================================= -->
+
+    <script src="javascript/metro.js"></script>
+
+</body>
+
+</html>
+
+Você pode manter todo o restante do conteúdo da sua Home dentro do <main>. Eu coloquei apenas uma parte acima para não duplicar todo o texto enorme que você mandou anteriormente.
+
+3. javascript/metro.js
+Este é o mais importante. Apague todo o conteúdo antigo do arquivo e coloque somente isto:
+
+// =====================================================
+// BOTÃO ENTRAR
+// =====================================================
+
+const btnEntrar = document.getElementById("btnEntrar");
+
+if (btnEntrar) {
+
+    btnEntrar.addEventListener("click", function () {
+
+        window.location.href = "home.html";
+
+    });
+
+}
+
+
+// =====================================================
+// SISTEMA DE ÁUDIO DA HOME
+// =====================================================
+
+const telaAudio = document.getElementById("telaAudio");
+const btnAudio = document.getElementById("btnAudio");
+const musica = document.getElementById("musica");
+
+
+// Verifica se estamos na Home
+if (telaAudio && btnAudio && musica) {
+
+    // Volume
+    musica.volume = 0.3;
+
+    // O áudio não fica em loop
+    musica.loop = false;
+
+
+    // =============================================
+    // BOTÃO "ENTRAR COM ÁUDIO"
+    // =============================================
+
+    btnAudio.addEventListener("click", function () {
+
+        // Toca o áudio
+        musica.currentTime = 0;
+
+        musica.play()
+            .then(function () {
+
+                console.log("Áudio iniciado!");
+
+            })
+            .catch(function (erro) {
+
+                console.error(
+                    "Não foi possível tocar o áudio:",
+                    erro
+                );
+
+            });
+
+
+        // Remove a tela de blur
+        telaAudio.classList.add("sumir");
+
+
+        // Depois da animação, remove completamente
+        setTimeout(function () {
+
+            telaAudio.style.display = "none";
+
+        }, 500);
+
+    });
+
+}
+
+4. Adicione isto ao seu style.css
+/* =====================================================
+   TELA DE ÁUDIO
+   ===================================================== */
+
+#telaAudio {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 99999;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: rgba(0, 0, 0, 0.65);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    transition: opacity 0.5s ease;
+
+}
+
+
+/* Caixa central */
+
+.caixaAudio {
+
+    width: min(90%, 450px);
+
+    padding: 35px;
+
+    text-align: center;
+
+    background: #2e2e2e;
+
+    border: 1px solid #444;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 10px 40px rgba(0, 0, 0, 0.7);
+
+}
+
+
+/* Título */
+
+.caixaAudio h2 {
+
+    margin-top: 0;
+
+    color: #ff5058;
+
+}
+
+
+/* Texto */
+
+.caixaAudio p {
+
+    color: #eaeaea;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* Botão */
+
+#btnAudio {
+
+    padding: 15px 30px;
+
+    font-size: 1.1rem;
+
+    font-weight: bold;
+
+    color: white;
+
+    background: #ee1c25;
+
+    border: none;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s,
+        transform 0.2s;
+
+}
+
+
+#btnAudio:hover {
+
+    background: #ff5058;
+
+    transform: scale(1.05);
+
+}
+
+
+/* Animação para desaparecer */
+
+#telaAudio.sumir {
+
+    opacity: 0;
+
+    pointer-events: none;
+
+}
+
+Como vai funcionar
+Quando a pessoa acessar:
+
+home.html
+
+ela verá:
+
+┌─────────────────────────────────┐
+│                                 │
+│       🔴 PÁGINA DESFOCADA       │
+│                                 │
+│      🚇 Linha 3 - Vermelha      │
+│                                 │
+│  Clique para entrar com áudio   │
+│                                 │
+│       🔊 Entrar com áudio       │
+│                                 │
+└─────────────────────────────────┘
+
+Ao clicar:
+
+🔊 O áudio começa.
+
+🌫️ O blur desaparece.
+
+🚇 O site fica totalmente visível.
+
+🎵 O áudio toca uma única vez.
+
+Quando terminar, ele para.
+
+Não existe loop.
+
+Importante
+O nome do arquivo precisa ser exatamente:
+
+[1144] Metrô SP - Avisos Sonoros da Linha 1 - Azul_[cut_20sec].mp3
+
+e estar em:
+
+pages/
+└── audios/
+    └── [1144] Metrô SP - Avisos Sonoros da Linha 1 - Azul_[cut_20sec].mp3
+
+Se o áudio estiver em outra pasta, o src precisa ser alterado.
+
+

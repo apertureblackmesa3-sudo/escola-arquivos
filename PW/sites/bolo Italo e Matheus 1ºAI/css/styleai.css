@@ -1,0 +1,92 @@
+/* =============================================
+   RESET & BASE
+   ============================================= */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth; /* Faz a página deslizar suavemente */
+}
+
+body {
+  font-family: Helvetica, sans-serif;
+  background-color: rgb(238, 200, 47);
+  color: rgb(0, 0, 0);
+  text-align: center;
+}
+
+/* =============================================
+   CABEÇALHO
+   ============================================= */
+.cabecalho {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;                        /* era 600px — muito largo em telas pequenas */
+  background-color: #ff0000;
+  width: 100%;
+  padding: 15px;
+  border-bottom: 4px solid #000000;
+   border-radius: 0 0 20px 20px; 
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.cabecalho a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.cabecalho a:hover {
+  text-decoration: underline;
+}
+
+/* =============================================
+   HERO
+   ============================================= */
+.hero {
+  padding-top: 35px;               /* compensa o cabeçalho fixo */
+}
+
+.hero img {
+  width: 100%;
+  height: 700px;
+  object-fit: cover;               /* evita distorção */
+  display: block;
+}
+
+/* =============================================
+   CARD DE BOLO (.a)
+   ============================================= */
+.a {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin: 20px;
+  text-align: justify;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;                        /* era 600px — muito largo em telas pequenas */
+  background-color: #5f381f;
+  padding: 15px;
+   border-radius: 20px 
+  
+}
+
+.a img {
+  width: 450px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 30px;
+  box-shadow: 0 4px 10px rgba(177, 65, 65, 0.1);
+  flex-shrink: 0;                   /* impede que a imagem encolha */
+}
+footer{
+   background-color: #1a1a1a;
+    color: #ffffff;
+    padding: 40px 20px 20px 20px;
+      border-radius: 20px 20px 0 0 ; 
+}

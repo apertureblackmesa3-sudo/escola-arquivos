@@ -1,0 +1,79 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    min-height: 100vh;
+    padding: 30px 15px;
+    background: radial-gradient(
+        circle at -8.9% 51.2%, 
+        rgb(107, 238, 255) 0%, 
+        rgb(0, 26, 255) 15.9%, 
+        rgb(55, 0, 255) 15.9%, 
+        rgb(190, 77, 255) 24.4%, 
+        rgb(19, 30, 37) 24.5%, 
+        rgb(19, 30, 37) 66%
+    );
+}
+
+h1 {
+    color: whitesmoke;
+    margin-bottom: 20px;
+}
+
+#game-board {
+    display: grid;
+    grid-template-columns: repeat(5, 80px); /* Grade 5x5 */
+    gap: 5px;
+    justify-content: center;
+    margin: 20px auto;
+}
+
+.cell {
+    width: 80px;
+    height: 80px;
+    background-color: #d400ff; /* Luz acesa */
+    border: 2px solid #333;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.cell.off {
+    background-color: #333333; /* Luz apagada */
+}
+
+.Game-rules {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px;
+    color: #fff;
+    max-width: 600px;
+    margin: 30px auto 0;
+    line-height: 1.6;
+}
+
+.Game-rules h2 {
+    margin-bottom: 10px;
+    color: #ffcc00;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #333;
+    color: #fff;
+    border: 1px solid #555;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px 5px;
+    font-family: 'Courier New', Courier, monospace;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #555;
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+     <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="\escola\PW\sites\LAGF\estilos\inicio.css">
+  <link rel="shotcut icon" type="imagem/png" href="\escola\PW\sites\LAGF\image\logo-LAGF.ico">
+  <title>LAGF-login</title>
+</head>
+<body>
+    <div class="container">
+        <div id="login-form">
+            <h2>Entrar no Evento</h2>
+            <form>
+                <div class="form-group">
+                    <label for="login-email">E-mail</label>
+                    <input type="email" id="login-email" required placeholder="seu@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="login-senha">Senha</label>
+                    <input type="password" id="login-senha" required placeholder="Sua senha">
+                </div>
+                <button type="submit" class="btn">Entrar</button>
+            </form>
+            <div class="toggle-link">
+                Não tem uma conta? <span onclick="alternarFormulario()">Cadastre-se</span>
+            </div>
+        </div>
+        <div id="cadastro-form" class="hidden">
+            <h2>Cadastre-se no Evento</h2>
+            <form>
+                <div class="form-group">
+                    <label for="cadastro-nome">Nome Completo</label>
+                    <input type="text" id="cadastro-nome" required placeholder="Seu nome">
+                </div>
+                <div class="form-group">
+                    <label for="cadastro-email">E-mail</label>
+                    <input type="email" id="cadastro-email" required placeholder="seu@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="cadastro-senha">Senha</label>
+                    <input type="password" id="cadastro-senha" required placeholder="Crie uma senha">
+                </div>
+                <button type="submit" class="btn">Cadastrar</button>
+            </form>
+            <div class="toggle-link">
+                Já tem uma conta? <span onclick="alternarFormulario()">Faça login</span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function alternarFormulario() {
+            const loginForm = document.getElementById('login-form');
+            const cadastroForm = document.getElementById('cadastro-form');
+            
+            loginForm.classList.toggle('hidden');
+            cadastroForm.classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>

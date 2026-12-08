@@ -1,0 +1,154 @@
+/* =============================================
+   RESET & BASE
+   ============================================= */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth; /* Faz a página deslizar suavemente */
+}
+
+body {
+  font-family: Helvetica, sans-serif;
+  background-color: rgb(255, 206, 8);
+  color: rgb(0, 0, 0);
+  text-align: center;
+}
+/* =============================================
+   CABEÇALHO
+   ============================================= */
+.cabecalho {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;                        /* era 600px — muito largo em telas pequenas */
+  background-color: rgb(59, 27, 172);
+  width: 100%;
+  padding: 15px;
+  border-bottom: 4px solid #000000;
+  border-radius: 0 0 20px 20px; 
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.cabecalho a {
+  background-color:  rgb(59, 27, 172);; /* Cor de fundo (Verde) */
+  color: white;              /* Cor do texto */
+  border: none;              /* Remove a borda padrão */
+  
+  /* Espaçamento e Formato */
+  padding: 12px 24px;        /* Altura e largura interna */
+  font-size: 16px;           /* Tamanho da fonte */
+  font-weight: bold;         /* Deixa o texto em negrito */
+  border-radius: 8px;        /* Arredonda as bordas */
+  
+  /* Comportamento do Mouse */
+  cursor: pointer;           /* Muda o cursor para a mãozinha */
+  
+  /* Transição suave para animações */
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  border: 4px solid #ffffff;
+}
+
+.cabecalho a:hover {
+  text-decoration: underline;
+   background-color: #000000;
+  /* Aumenta o botão em 10% */
+  transform: scale(1.1); 
+  /* Adiciona uma sombra */
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2); 
+}
+
+/* =============================================
+   banner
+   ============================================= */
+.banner {
+  padding-top: 35px;               /* compensa o cabeçalho fixo */
+}
+
+.banner img {
+  width: 100%;
+  height: 700px;
+  object-fit: cover;               /* evita distorção */
+  display: block;
+}
+
+/* =============================================
+   CARD Dos valores (.a)
+   ============================================= */
+.a {
+  position: relative;
+   color: rgb(255, 255, 255);
+  display: flex;
+  font-size: 20px;
+  align-items: center;
+  gap: 20px;
+  flex-direction: column;
+  margin: 20px;
+  text-align: justify;
+  justify-content: center;
+  gap: 40px;                        /* era 600px — muito largo em telas pequenas */
+  background-color: rgba(48, 48, 48, 0.616);
+  padding: 40px;
+  border-radius: 20px;
+}
+.a img {
+  width: 450px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 30px;
+  box-shadow: 0 4px 10px rgba(177, 65, 65, 0.1);
+  flex-shrink: 0;                   /* impede que a imagem encolha */
+}
+footer{
+   background-color: #1a1a1a;
+    color: #ffffff;
+    padding: 40px 20px 20px 20px;
+      border-radius: 20px 20px 0 0 ; 
+}
+.carousel-container {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.carousel {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding: 16px 0;
+}
+.card {
+  flex: 0 0 250px; /* Largura fixa para cada card */
+  height: 350px;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+  scroll-snap-align: start;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+input[type="text"], textarea {
+  width: 100%;             /* Largura total do container (ou use um valor fixo como 500px) */
+  max-width: 1600px;        /* Aumenta a largura máxima permitida */
+  padding: 5px 4px;      /* Aumenta o espaço interno, deixando a caixa mais alta e espaçosa */
+  font-size: 1.1rem;       /* Aumenta o tamanho do texto digitado */
+  border: 2px solid #ccc;  /* Espessura e cor da borda */
+  border-radius: 12px;     /* Deixa as bordas arredondadas (quanto maior o valor, mais arredondado) */
+  box-sizing: border-box;  /* Garante que o padding não ultrapasse a largura total */
+  outline: none;
+  transition: border-color 0.3s ease;
+  
+}
+
+input[type="text"]:focus, textarea:focus {
+  border-color: #0066cc;   /* Cor da borda ao clicar */
+}

@@ -1,0 +1,49 @@
+frota-k
+  Frota K do Metrô de São Paulo é uma série de TUES reformados da Frota C, originalmente construídos pela Cobrasma, de identificação atual K01 a K25, sendo complementados pela Frota L, cuja numeração começa no L26 e termina no L47. Ela nunca havia operado fora da Linha 3-Vermelha, até Junho de 2025, quando a composição "K11" fez sua viagem inaugural na Linha 1-Azul.
+  A história desta começou em meados de 2009, quando o Metrô iniciou a modernização de 98 trens de sua frota, sendo 51 trens da linha 1 e 47 trens da linha 3 Vermelha. Sendo que os trens seriam dividos em quatro lotes:
+•25 trens (A01 ao A25) modernizados pelo consórcio Modertrem, formado pelas empresas Alstom e Siemens;
+•26 trens (A26 ao A51) modernizados pelo consórcio BTT, formado pelas empresas Bombardier e Tejofran;
+•22 Trens (D26 ao D47) modernizados pelo consórcio Reformas Metrô, formado pelas empresas Alstom e IESA;
+•25 Trens (C01 ao C25) modernizados pelo consórcio MTTrens, formado pelas empresas T'Trans, MPE e Temoinsa;
+A primeira unidade mandada para o consórcio MTTrens foi a C-301, que retornou para o Metrô já totalmente repaginada e com prefixo K01, em novembro de 2010. Após vários testes, a mesma foi entregue a operação comercial em 10 de junho de 2011, na linha 3-Vermelha pelo governador Geraldo Alckmin, como 1°Trem Modernizado.
+O último modernizado desta frota é o K02, que estreou em 2015 na linha 3-Vermelha.
+  A frota K ficou muito conhecida após ter sido envolvida em uma grande polêmica, em relação a problemas que ocorreram no início de sua operação. Mas um trem em específico era o terror de todos, o famoso K07. Tudo começou, quando o carro K075 da composição K07 descarrilou nas proximidades da estação Palmeiras-Barra Funda, em 05 de agosto de 2013. Após isso, o Metrô reteu todas as demais unidades da frota K que operavam na época, deixando um desfalque de 7 trens na frota da linha 3. Por conta de diversos problemas, aquele ano terminou com a informação de que em um mês, a frota K teria apresentado cerca de 696 falhas, sendo que 300 delas ocorreram só no K07.
+Denúncias do Sindicato dos Metroviários, alegavam que os operadores dos trens evitavam assumir o comando dos trens desta frota com receio de que algo pior pudesse vir a ocorrer. Além disso, afirmaram que a modernização teria saído mais cara do que a compra de novos trens e que a tela de monitoramento dos equipamentos na cabine (chamada DDU), apresentava informações duvidosas ou sem procedência. As composições apontadas por funcionários, que teriam sido envolvidas em ocorrências graves seriam as de prefixo: K01, K03, K05, K07, K10, K11, K14, K15, K19, K22 e K24.
+O Ministério Público foi acionado para investigar o caso. A líder do consórcio é a empresa T'Trans, uma das empresas acusadas de formação de cartel para burlar a concorrência em editais de fornecimento de trens e ampliação da malha metroferroviária paulista. De acordo com as denúncias da Siemens, também envolvida em fraudes, membros da administração do PSDB nos governo Mário Covas, Geraldo Alckmin e José Serra teriam participado do conluio. Os promotores que apuram o caso, estimam que o esquema teria retirado 900 milhões de reais dos cofres públicos. 
+O último incidente envolvendo a frota K, foi em 31 de agosto de 2022, quando o próprio K07 colidiu com o final de uma das vias do pátio Belém durante testes com o novo sistema de sinalização CBTC. Porém, desta vez, a culpa foi de um técnico da Alstom que estava realizando testes estáticos com o trem e gerou um comando errado no computador de bordo, fazendo o mesmo movimentar-se de forma indevida. Após o acidente, o Metrô imobilizou um outro trem, o K01, e trocou um carro entre eles para retornar o K07 (renumerando o K011 para K071). Quanto ao K071 original acidentado e os demais 5 carros do K01 (K012 ao K016), estão retidos no pátio Itaquera e aguardando para serem colocados em operação novamente. 
+
+
+frota-g
+O famoso Alstom A96 foi fabricado em meados de 2008/2009, sendo entregue para a linha 2-Verde no dia 28 de março de 2009.
+Após necessidades operacionais, em 2012, foi dado início a realocação de parte destes trens para a linha 3-Vermelha. E em 2018, foi a vez da linha 1-Azul recebê-los também. Atualmente, a frota G é a que possui melhor MKBF comparado as demais frotas.
+Em 28 de março de 2009, entrou em operação o primeiro dos dezesseis novos trens da chamada frota G.Frete ferroviário
+A aquisição dessa frota foi feita por meio de um aditivo em um contrato assinado em 1992 e que previa a compra de 67 trens de 6 carros, divididos da seguinte forma:
+Lote I – 45 trens para a Linha Vila Madalena-Vila Prudente
+Lote II- 22 trens, sendo 16 para complementação de frota da Linha 3 e 6 para a expansão Itaquera- Guaianases. Atualmente este trecho é operado pela CPTM.
+Em 2007, a Companhia do Metropolitano de São Paulo realizou um aditivo de 15% no contrato do Lote II. Até então 11 trens desse contrato haviam sido entregues, as composições da Frota E. A realização desse expediente ocasionou em questões jurídico. Os trens foram construídos na fabrica da Alstom, no bairro da Lapa em São Paulo. Durante a fase de projeto a adoção de ar condicionado gerou uma redução da altura interna dos trens, gerando controvérsias na imprensa.
+
+O primeiro trem da frota G foi entregue em 28 de março de 2009 na estação Alto do Ipiranga. Tempo depois foi descoberta uma falha nos eixos dos rodeiros, que poderia causar até descarrilhamento. Com isso, toda a frota G foi recolhida para testes e reparos (que envolveram a troca dos eixos de todos os trens). Posteriormente foi descoberto que uma subfornecedora da Alstom, prensou as rodas nos eixos com uma prensa hidráulica defeituosa.
+Os trens possuem o interior verde, porque foram adquiridos para operar na linha verde. Mas o Metrô realocando as 16 unidades para as linhas 3-vermelha e para a Linha 1-Azul.
+Um dos motivos desse trem ter ido para a linha que liga Itaquera à Barra Funda é que além das portas mais largas,  o modelo junto com a frota H, possui o melhor MKBF, (Mean Kilometer Between Failure), sigla em inglês equivalente à quilometragem média rodada entre falhas ou avarias, define o índice de quebra eletromecânica da frota por quilômetro.Frete ferroviário
+Na linha mais carregada do sistema, e uma das maiores do mundo, é justo que tenha um trem para suportar a grande demanda.
+
+Até hoje, a frota foi envolvida em um acidente, quando um dos trens que estava indo da Linha 2-verde para o pátio Jabaquara, e precisava utilizar a linha 1-azul, bateu em um outro trem da frota A no intercâmbio entre as linhas
+
+
+
+
+
+frota-h
+A Frota H do Metrô de São Paulo é uma série de TUEs fabricados entre 2007 e 2010 pela CAF, sendo os dois primeiros trens fabricados na Espanha e os 15 demais fabricados em Hortolândia.
+
+Com a modernização das linhas 1 e 3 do Metrô, a Companhia do Metropolitano realizou um estudo, no qual foi constatada a necessidade de aquisição de 17 novas composições de 6 carros. Assim, em 16 de agosto de 2007, foi realizada a concorrência internacional nº 41257212. As empresas Alstom e CAF apresentaram propostas, tendo a empresa espanhola Construcciones y Auxiliar de Ferrocarriles (CAF) sido a vencedora, no valor de R$410.024.445,00.[3]
+
+Devido a uma exigência do estado de São Paulo[4], a empresa CAF teve de abrir uma fábrica no Brasil, localizada em Hortolândia[5], para fabricar 15 das 17 composições do Metrô de São Paulo e 38 das 40 composições adquiridas para a CPTM na mesma época. O projeto dos 17 trens, assim como a construção das duas primeiras composições, foram feitos na fábrica da CAF em Zaragoza, Espanha, com os trens sendo trazidos de navio para o porto de Santos em dezembro de 2009
+O primeiro trem entrou em operação em 28 de março de 2010. Até o fim de 2011, todos os 17 trens foram entregues. Durante os primeiros meses de operação, os trens sofreram com defeitos de fabricação nos truques e no piso, demandando retrabalhos por parte da CAF.[7]
+
+Em 2020, os 17 trens encontravam-se em processo de instalação dos equipamentos do CBTC, sistema de sinalização que estava em implantação nesse mesmo momento nas linhas 1 e 3, sendo testados na linha 2, que já tinha o sistema em operação
+A aquisição da Frota H foi realizada em meio a um processo do Tribunal de Contas do estado de São Paulo, que declarou irregular a compra das Frotas E e G (fornecidas pelas Alstom). Assim, a Alstom perdeu a licitação e desde então nunca mais venceu grandes concorrências no Metrô de São Paulo e na CPTM, limitando-se a duas pequenas encomendas para a CPTM.[9]
+
+A exigência de fabricação local por parte do governo do estado, atendendo ao lobby da Associação Brasileira da Indústria Ferroviária (ABIFER)[10], limitou a concorrência na aquisição de trens em São Paulo. Na mesma época o governo do Rio de Janeiro adquiriu trens fabricados na China, por valores menores
+2 de agosto de 2010 – Após falha na suspensão, trem da Frota H raspa em plataforma da estação Sé, da Linha 3.[13]
+16 de maio de 2012 – Falha em equipamento de sinalização causa colisão leve entre trens das Frotas C e H. Essa foi a primeira colisão durante a operação da história do Metrô

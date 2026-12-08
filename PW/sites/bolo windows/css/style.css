@@ -1,0 +1,40 @@
+ body 
+{
+  font-family: Helvetica, sans-serif;
+ background-color: rgb(241, 206, 52);
+ color: rgb(0, 0, 0);
+ text-align: center;
+ margin: 0; padding: 0; box-sizing: border-box;
+}
+.cabecalho 
+{
+   text-align: center; /* Centraliza o texto e os links */
+    display: flex;
+    justify-content: center;
+    gap: 70px; 
+   /* 1. Define a cor de fundo da barra */
+  background-color: #ff0000; 
+ width: 100%;
+  padding: 15px;
+  /* 4. Coloca uma linha cinza bem fina na borda inferior para separar do resto do site */
+  border-bottom: 4px solid #000000; 
+  /* 5. Faz a barra ficar fixa no topo mesmo quando o usuário rola a página (opcional) */
+  position: fixed;
+  top: 0;
+  left: 0;
+  /* 6. Evita que o conteúdo do site fique por cima da barra */
+  z-index: 1000;
+  display: flex;                /* Ativa o Flexbox */
+    justify-content: center;      /* Centraliza os botões lado a lado */
+    align-items: center;          /* Alinha verticalmente */
+    gap: 15px;
+}
+.hero img {
+  width: 100%;
+  height: 700px;
+  object-fit: cover; /* corta a imagem para preencher o espaço */
+}
+
+
+
+

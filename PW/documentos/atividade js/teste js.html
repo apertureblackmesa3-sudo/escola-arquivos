@@ -1,0 +1,16 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Teste Erro Head</title>
+<!-- Script carregado muito cedo -->
+<script src="erro.js"></script>
+</head>
+<body>
+<h1 id="titulo">Texto Original</h1>
+</body>
+</html>
+// erro.js
+const titulo = document.getElementById("titulo");
+titulo.innerText = "Texto Alterado!"; // Erro: Cannot read properties of null
